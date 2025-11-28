@@ -1,0 +1,10 @@
+torch
+torchvision
+fastapi
+uvicorn
+pillow
+icrawler
+selenium
+requests
+scikit-learn
+webdriver-manager
